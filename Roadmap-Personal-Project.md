@@ -7,8 +7,7 @@ Pekan
 4. Membuat halaman supplier, permintaan, pembelian (barang masuk), pengiriman (barang keluar), menerapkan navigasi pada halaman tersebut 
    serta melakukan layouting.
 5. Membuat halaman hapus barang yang berisikan barang-barang yang telah dihapus dari data barang, menerapkan navigasi pada halaman tersebut 
-   serta melakukan layouting.
-5. Mengkoneksikan project dengan data.
+   serta melakukan layouting. Setelah itu mengkoneksikan project dengan data.
 6. Menerapkan autentikasi pada register dan login.
 7. Publish project
 
