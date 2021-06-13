@@ -1,0 +1,2 @@
+Mulai masuk ke dalam coding angular dengan memulainya ke title dalam aplikasi web yang akan dibuat.
+![Progress](https://user-images.githubusercontent.com/76701259/121813211-42551e00-cc95-11eb-91e9-4250664325a6.png)
